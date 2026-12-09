@@ -1,0 +1,10 @@
+{
+  "CorrNet": {
+    "original_checkpoint_sha256": "22ca5b53c0c78a825db682055dddefc4a7c7ad4221e023ec63b0aa022e731e01",
+    "inference_checkpoint_sha256": "f8b610c5ea258cc12f4a5dcbd894c18a123445bf78c3cc8dc6e6a3e0d2e3e0d7"
+  },
+  "DualRes-BSN": {
+    "original_checkpoint_sha256": "7de126e7c31b4318093720b7475f9d9fb67cdee3e0a2b7eba9bdcdfe3cd3b140",
+    "inference_checkpoint_sha256": "66707e5b8fc283aff60ca8c574c7409f9db9e0c91cfdfb4c408866126874de2f"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "site": "Abby Road, Washington, USA",
+  "window_id": "ABBY_w1",
+  "item_id": "S2B_10TER_20180821_1_L2A",
+  "date": "2018-08-21",
+  "corrnet_context_items": [
+    "S2A_10TER_20180819_1_L2A",
+    "S2A_10TER_20180829_0_L2A",
+    "S2B_10TER_20180814_1_L2A",
+    "S2B_10TER_20180903_1_L2A",
+    "S2A_10TER_20180809_1_L2A",
+    "S2A_10TER_20180905_1_L2A"
+  ],
+  "corrnet_crop_20m": [
+    0,
+    0,
+    156,
+    156
+  ],
+  "reflectance_convention": "Earth Search harmonised DN times scale"
+}
