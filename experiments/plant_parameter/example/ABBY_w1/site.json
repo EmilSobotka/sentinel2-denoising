@@ -1,0 +1,19 @@
+{
+ "window_id": "ABBY_w1",
+ "lat": 45.7542895,
+ "lon": -122.3294905,
+ "half_m": 1560,
+ "size_m": 3120,
+ "tile": "10TER",
+ "crs": "EPSG:32610",
+ "bounds": [
+  550560.0,
+  5065380.0,
+  553680.0,
+  5068500.0
+ ],
+ "n_dates": 182,
+ "collection": "sentinel-2-l2a",
+ "scan_version": "grounded_scan 2026-10-26 v1",
+ "version": "grounded_pull 2026-10-26 v1"
+}

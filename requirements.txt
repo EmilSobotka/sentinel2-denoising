@@ -2,3 +2,9 @@ numpy>=1.26,<2
 pandas>=2,<4
 torch>=2.5
 matplotlib>=3.7
+pyproj
+pystac-client
+rasterio
+scipy
+bm3d==4.0.3
+bm4d==4.2.5

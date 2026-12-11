@@ -2,6 +2,11 @@
 __pycache__/
 *.py[cod]
 outputs/
+/data_downloads/
+/experiments/plant_parameter/example/ABBY_w1/cache/
+/experiments/plant_parameter/example/ABBY_w1/dates/*
+!/experiments/plant_parameter/example/ABBY_w1/dates/2018-06-27_S2A_10TER_20180627_0_L2A.npz
+!/experiments/plant_parameter/example/ABBY_w1/dates/2018-06-27_S2A_10TER_20180627_0_L2A.n10.npz
 /tests/
 /_backup_corrnet_original/
 /_backup_dualres_original/
