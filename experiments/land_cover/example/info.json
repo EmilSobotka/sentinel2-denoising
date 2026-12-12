@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "patch_count": 10,
+  "class_names": [
+    "Agro-forestry areas",
+    "Arable land",
+    "Beaches, dunes, sands",
+    "Broad-leaved forest",
+    "Coastal wetlands",
+    "Complex cultivation patterns",
+    "Coniferous forest",
+    "Industrial or commercial units",
+    "Inland waters",
+    "Inland wetlands",
+    "Land principally occupied by agriculture, with significant areas of natural vegetation",
+    "Marine waters",
+    "Mixed forest",
+    "Moors, heathland and sclerophyllous vegetation",
+    "Natural grassland and sparsely vegetated areas",
+    "Pastures",
+    "Permanent crops",
+    "Transitional woodland, shrub",
+    "Urban fabric"
+  ],
+  "input": "original reBEN normalized classifier input",
+  "note": "Prepared inputs; original scene downloads and temporal context are not included.",
+  "frozen_reference": "Saved predictions from the published frozen ResNet-50."
+}

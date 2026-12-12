@@ -1,0 +1,5 @@
+# In addition to the repository's main requirements.
+torchvision
+timm
+safetensors
+zstandard

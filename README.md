@@ -2,9 +2,10 @@
 
 This repository will contain all code required to recreate the experiments and results listed in the paper.
 It currently includes the code and model weights to run CorrNet and DualRes-BSN,
-as well as the plant-parameter retrieval experiment. See the
-[plant-parameter README](experiments/plant_parameter/README.md) for its setup
-and commands. The remaining experiments will be added later.
+and the plant-parameter retrieval and land-cover classification experiments.
+See the [plant-parameter README](experiments/plant_parameter/README.md) and
+[land-cover README](experiments/land_cover/README.md) for their setup and commands.
+The remaining experiments will be added later.
 
 ## Setup
 
